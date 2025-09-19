@@ -1,0 +1,11 @@
+numero_matricula,nome,professor,siape,codigo_disciplina,nome_disciplina,nota1,nota2,nota3,frequencia,status_esperado
+12345,Juquinha,Eiji Adachi,67890,DIM0507,Teste de Software I,8.0,9.0,2.9,75,REC
+12346,Maria Silva,Ana Santos,12345,DIM0508,Algoritmos I,7.0,8.5,9.0,85,APR
+12347,João Pedro,Carlos Lima,54321,DIM0509,Estruturas de Dados,2.0,1.5,2.5,80,REP
+12348,Ana Costa,Lucia Mendes,98765,DIM0510,Banco de Dados,5.0,4.5,5.5,70,REPF
+12349,Pedro Santos,Roberto Silva,11111,DIM0511,Redes de Computadores,1.0,2.0,1.5,60,REPMF
+12350,Carla Oliveira,Fernanda Cruz,22222,DIM0512,Engenharia de Software,6.0,7.0,8.0,90,APR
+12351,Bruno Alves,Marcos Vieira,33333,DIM0513,Inteligência Artificial,4.0,5.0,6.0,80,REC
+12352,Julia Rocha,Patricia Gomes,44444,DIM0514,Sistemas Operacionais,10.0,9.5,9.8,95,APR
+12353,Rafael Moura,Anderson Dias,55555,DIM0515,Compiladores,3.0,2.5,3.5,85,REC
+12354,Camila Torres,Beatriz Lima,66666,DIM0516,Computação Gráfica,0.5,1.0,0.8,45,REPMF
