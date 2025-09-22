@@ -1,4 +1,4 @@
-package br.ufrn.imd;
+package matheusGabrielSoutoLiraFreitas;
 
 public class Docente {
 	private String nome;

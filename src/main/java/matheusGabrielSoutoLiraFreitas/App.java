@@ -1,4 +1,4 @@
-package br.ufrn.imd;
+package matheusGabrielSoutoLiraFreitas;
 
 /**
  * Hello world!
